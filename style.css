@@ -1,0 +1,41 @@
+html, body {
+	margin: auto;
+	padding: 0;
+	display: block;
+	background-color: #000000;
+}
+body h1 {
+	text-align: left;
+	color: #FFFFFF;
+	font-family: Segoe, "Segoe UI", "DejaVu Sans", "Trebuchet MS", Verdana, sans-serif;
+	font-size: 55px;
+	letter-spacing: 11px;
+	text-shadow: 5px 4px 6px #F9F9F9;
+}
+body p1 {
+	text-align: left;
+	color: #FFFFFF;
+	font-family: Segoe, "Segoe UI", "DejaVu Sans", "Trebuchet MS", Verdana, sans-serif;
+	font-size: 15px;
+	letter-spacing: 11px;
+	text-shadow: 5px 4px 6px #F9F9F9;
+	line-height: 54px;
+}
+body img {
+	margin: auto;
+	display: block;
+}
+
+body p2 {
+	text-align: center;
+	color: #688BFF;
+	font-family: Segoe, "Segoe UI", "DejaVu Sans", "Trebuchet MS", Verdana, sans-serif;
+	font-size: 15px;
+	letter-spacing: 11px;
+	text-shadow: 5px 4px 6px #688BFF;
+	line-height: 54px;
+	display: block;
+}
+canvas {
+  display: block;
+}
